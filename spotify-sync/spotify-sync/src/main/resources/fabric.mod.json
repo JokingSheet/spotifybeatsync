@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "spotifysync",
+  "version": "${version}",
+  "name": "Spotify Sync - Music Experience",
+  "description": "Verwandelt Minecraft in ein Musik-Erlebnis: Spotify-Sync, Lyrics-Partikel, Beat-Effekte, Chorus-Explosionen und ein Cinematic Mode.",
+  "authors": [
+    "Spotify Sync"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.spotifysync.SpotifySyncClient"
+    ],
+    "main": [
+      "de.spotifysync.SpotifySyncMain"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "spotifysync.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

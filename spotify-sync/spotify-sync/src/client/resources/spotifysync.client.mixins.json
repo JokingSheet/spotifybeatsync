@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "package": "de.spotifysync.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CameraMixin",
+    "CameraDetachMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
